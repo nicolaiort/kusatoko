@@ -25,7 +25,7 @@ jobs:
           private-key: ${{ secrets.RENOVATE_APP_PRIVATE_KEY }}
 
       - name: Checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           # App token so the pushed tag triggers the Docker workflow.
           token: ${{ steps.app-token.outputs.token }}
